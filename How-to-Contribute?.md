@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 
 * You must be familiar with git. A basic knowledge of the commands: `push`, `pull`, `add`, `commit`, `branch`, `checkout` would suffice
 
@@ -11,6 +11,7 @@
 * Knowledge of Markdown style writing and basic HTML might help you to represent your content better
 
 ## Style Guide<a name="styleguide"></a>
+
 * Each branch will house only a single directory. All the files must reside inside it
 
 * All your code for drwaing a figure would reside in a separate `.py` file.
@@ -21,6 +22,7 @@
 ## "Fork & Pull Request model" for code contribution
 
 ### The instructions in brief
+
 1. Install Git.
 2. Register at GitHub. Create your fork of NN-Notes repository https://github.com/rajubapi/NN-Notes (see https://help.github.com/articles/fork-a-repo for details).
 3. Choose a task for yourself from the [TODO list](https://github.com/rajubapi/NN-Notes/wiki/TODO-list)
@@ -43,13 +45,13 @@ Following these guidelines will increase the likelihood of your pull request (PR
 
 Consider that you have made a commit which does the follows:
 
-```bash
+```
 This commit will add the draw function
 ```
 
 Your commit message will look like so:
 
-```bash
+```
 Add the draw function
 ```
 
