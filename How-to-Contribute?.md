@@ -18,8 +18,9 @@
 * These `figure` files created then shall be imported into the jupyter notebook. You may choose to write a single function called `display()`  with necessary parameters to display the figure. This way the notebook will house only the important stuff. Peeps can have a peek at the code if they choose so...
 
 
-# "Fork & Pull Request model" for code contribution
-## The instruction in brief
+## "Fork & Pull Request model" for code contribution
+
+### The instructions in brief
 1. Install Git.
 2. Register at GitHub. Create your fork of NN-Notes repository https://github.com/rajubapi/NN-Notes (see https://help.github.com/articles/fork-a-repo for details).
 3. Choose a task for yourself from the [TODO list](https://github.com/rajubapi/NN-Notes/wiki/TODO-list)
