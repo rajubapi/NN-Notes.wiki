@@ -50,13 +50,20 @@
 
 - Implementation examples (using svmlib)
 
-### Unsupervised Learning
+## Unsupervised Learning
+### Self-organizing Map (SOM) 
+ - applications
 
-- SOM applications
-- Autoencoder (AE) for representation learning (Not supervised, but is it fully unsupervised?)
-  1. encoder, decoder, tied weights
-  2. undercomplete, overcomplete representations, denoising AE, contractive AE
-  3. deep autoencoder
+### Adaptive Resonance Theory (ART)
+ - This is one powerful idea from Carpenter and Grossberg (http://sites.bu.edu/steveg/) 
+ - Solves the Stability-Plasticity Dilemma (BP suffers from this and leads to Catastrophic Forgetting)
+ - Binary ART and applications
+
+### Autoencoder (AE) 
+  - for representation learning (Not supervised, but is it fully unsupervised?)
+  - encoder, decoder, tied weights
+  - undercomplete, overcomplete representations, denoising AE, contractive AE
+  - deep autoencoder
 
 ### Hopfield Nets
 
@@ -75,7 +82,7 @@
 - Restricted Boltzmann Machine
 - Deep Belief Nets
 
-### Reinforcement Learning (RL)
+## Reinforcement Learning (RL)
 
 - Classical (Pavlovian) versus Operant (Instrumental) conditioning
 - Rescorla-Wagner model of conditioining
