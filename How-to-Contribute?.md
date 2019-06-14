@@ -26,8 +26,8 @@
 1. Install Git.
 2. Register at GitHub. Create your fork of NN-Notes repository https://github.com/rajubapi/NN-Notes (see https://help.github.com/articles/fork-a-repo for details).
 3. Choose a task for yourself from the [TODO list](https://github.com/rajubapi/NN-Notes/wiki/TODO-list)
-4. Choose a base branch for your work.The base branch here is "contributions".
-5. Create a new branch (with a meaningful name) from the base branch you chose.
+4. Choose **"contributions"** branch as the base branch for your work.
+5. Create a new branch (with a meaningful name) from this base branch.
 6. Add the content following our [Style Guide](#styleguide).
 7. When you are done, push your branch to your GitHub fork; then create a pull request from your branch to the base branch (see https://help.github.com/articles/using-pull-requests for details).
 
